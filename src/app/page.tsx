@@ -39,7 +39,7 @@ export default async function Home() {
         <div className="container mx-auto flex h-16 items-center justify-between px-4 md:px-6">
           <div className="flex items-center gap-2">
             <CalendarCheck2 className="h-7 w-7 text-primary" />
-            <h1 className="text-2xl font-bold text-primary">CampusPulse</h1>
+            <h1 className="text-2xl font-bold text-primary">Blitz</h1>
           </div>
         </div>
       </header>
@@ -48,7 +48,7 @@ export default async function Home() {
       </main>
       <footer className="border-t py-6">
         <div className="container mx-auto px-4 text-center text-sm text-muted-foreground md:px-6">
-          <p>&copy; {new Date().getFullYear()} CampusPulse. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Blitz. All rights reserved.</p>
         </div>
       </footer>
     </div>
